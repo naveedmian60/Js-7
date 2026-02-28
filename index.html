@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Assignments | Arrays Methods</title>
+ 
+</head>
+<body>
+  <header>
+    <div class="title">Assignments &nbsp; <span style="font-weight:normal">Chapter 15 - 20</span></div>
+    <div>
+      <input type="text" placeholder="Search" />
+      <button>Search</button>
+    </div>
+  </header>
+
+  <h1>Chapter # 15 - 20 | Arrays: It's Methods & for loops</h1>
+  <hr />
+
+  <div class="container">
+    <div class="row">
+      <div class="box">
+        <h3>Input</h3>
+        <textarea id="inputText" placeholder="Type your text here"></textarea>
+        <div class="center"><button onclick="clearInput()">Clear</button></div>
+      </div>
+
+      <div class="box dark">
+        <h3>Original String</h3>
+        <pre id="originalText">1) Faisalabad   2) Lahore   3) Karachi   4) Islamabad   5) Burewala   6) Sheikhupura   7) Kashmir</pre>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="box">
+        <h3>Buttons</h3>
+        <div class="btns">
+          <button onclick="simpleAlert()">Simple Alert</button>
+          <button onclick="printName()">Print My Name</button>
+          <button onclick="printCities()">Print All Cities</button>
+          <button onclick="addCity()">Add Your City In List</button>
+          <button onclick="generateTable()" style="grid-column: span 2;">Generate Table</button>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Output / Result</h3>
+        <div id="output" class="output"></div>
+      </div>
+    </div>
+
+    <div class="center">
+      <button class="clear-btn" onclick="clearOutput()">Clear Output</button>
+    </div>
+  </div>
+
+  <footer>© 2022. Assignments By www.umairahmad.net</footer>
+
+  <script src="java.js"> </script>
+</body>
+</html>
